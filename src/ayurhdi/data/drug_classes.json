@@ -1,0 +1,58 @@
+{
+  "anticoagulants": {
+    "label": "Oral anticoagulants (vitamin K antagonists)",
+    "members": ["warfarin", "acenocoumarol"]
+  },
+  "antiplatelets": {
+    "label": "Antiplatelet drugs",
+    "members": ["aspirin", "ecosprin", "clopidogrel", "prasugrel", "ticagrelor"]
+  },
+  "antidiabetics": {
+    "label": "Blood-sugar-lowering drugs",
+    "members": ["metformin", "glibenclamide", "glyburide", "glimepiride", "gliclazide", "glipizide", "pioglitazone", "sitagliptin", "vildagliptin", "teneligliptin", "insulin"]
+  },
+  "thyroid_hormones": {
+    "label": "Thyroid hormone replacement",
+    "members": ["levothyroxine", "thyroxine", "liothyronine"]
+  },
+  "sedatives": {
+    "label": "Sedatives and GABA-acting drugs",
+    "members": ["alprazolam", "clonazepam", "diazepam", "lorazepam", "zolpidem", "phenobarbital"]
+  },
+  "corticosteroids": {
+    "label": "Corticosteroids",
+    "members": ["prednisolone", "prednisone", "methylprednisolone"]
+  },
+  "potassium_losing_diuretics": {
+    "label": "Potassium-losing diuretics",
+    "members": ["hydrochlorothiazide", "chlorthalidone", "indapamide", "furosemide", "torsemide"]
+  },
+  "antihypertensives": {
+    "label": "Blood-pressure-lowering drugs",
+    "members": ["amlodipine", "telmisartan", "losartan", "olmesartan", "enalapril", "ramipril", "metoprolol", "atenolol", "propranolol", "hydrochlorothiazide", "chlorthalidone"]
+  },
+  "cardiac_glycosides": {
+    "label": "Cardiac glycosides",
+    "members": ["digoxin"]
+  },
+  "cyp1a2_substrates": {
+    "label": "Drugs cleared mainly by CYP1A2",
+    "members": ["theophylline", "clozapine", "tizanidine", "duloxetine"]
+  },
+  "cyp2c9_substrates": {
+    "label": "Drugs cleared mainly by CYP2C9",
+    "members": ["warfarin", "phenytoin", "glimepiride", "losartan"]
+  },
+  "cyp2c19_substrates": {
+    "label": "Drugs cleared mainly by CYP2C19",
+    "members": ["clopidogrel", "omeprazole", "escitalopram", "diazepam"]
+  },
+  "cyp2d6_substrates": {
+    "label": "Drugs cleared mainly by CYP2D6",
+    "members": ["metoprolol", "tramadol", "codeine", "fluoxetine", "paroxetine"]
+  },
+  "cyp3a4_substrates": {
+    "label": "Drugs cleared mainly by CYP3A4",
+    "members": ["tacrolimus", "cyclosporine", "midazolam", "atorvastatin", "simvastatin", "amlodipine", "diltiazem", "saquinavir"]
+  }
+}

@@ -1,0 +1,179 @@
+[
+  {
+    "id": "ashwagandha",
+    "sanskrit": "Ashwagandha",
+    "english": "Indian ginseng, winter cherry",
+    "botanical": "Withania somnifera (L.) Dunal",
+    "part_used": "root",
+    "aliases": ["ashwagandha", "ashvagandha", "asgandh", "withania", "withania somnifera", "indian ginseng", "winter cherry"],
+    "safety_notes": [
+      {
+        "note": "Herb-induced liver injury reported, usually cholestatic and self-limiting; deaths reported in people with pre-existing chronic liver disease.",
+        "source_ids": ["pmid:37756041", "pmid:31991029"]
+      }
+    ]
+  },
+  {
+    "id": "haridra",
+    "sanskrit": "Haridra",
+    "english": "Turmeric",
+    "botanical": "Curcuma longa L.",
+    "part_used": "rhizome (curcumin)",
+    "aliases": ["haridra", "haldi", "turmeric", "curcuma", "curcuma longa", "curcumin"],
+    "safety_notes": []
+  },
+  {
+    "id": "guduchi",
+    "sanskrit": "Guduchi",
+    "english": "Giloy, heart-leaved moonseed",
+    "botanical": "Tinospora cordifolia (Willd.) Miers",
+    "part_used": "stem",
+    "aliases": ["guduchi", "giloy", "gulvel", "amrita", "tinospora", "tinospora cordifolia"],
+    "safety_notes": [
+      {
+        "note": "Autoimmune-like hepatitis reported, especially in people with underlying autoimmune disease; most cases resolved after stopping the herb.",
+        "source_ids": ["pmid:34230786", "pmid:35068778"]
+      }
+    ]
+  },
+  {
+    "id": "guggulu",
+    "sanskrit": "Guggulu",
+    "english": "Indian bdellium, gugul",
+    "botanical": "Commiphora wightii (Arn.) Bhandari (syn. C. mukul)",
+    "part_used": "oleo-gum resin (gugulipid)",
+    "aliases": ["guggulu", "guggul", "gugul", "gugulipid", "commiphora", "commiphora mukul", "commiphora wightii"],
+    "safety_notes": []
+  },
+  {
+    "id": "yashtimadhu",
+    "sanskrit": "Yashtimadhu",
+    "english": "Licorice, liquorice",
+    "botanical": "Glycyrrhiza glabra L.",
+    "part_used": "root (glycyrrhizin)",
+    "aliases": ["yashtimadhu", "mulethi", "jethimadh", "licorice", "liquorice", "glycyrrhiza", "glycyrrhiza glabra", "glycyrrhizin"],
+    "safety_notes": [
+      {
+        "note": "Sustained high intake can cause pseudo-hyperaldosteronism: hypertension, hypokalaemia and oedema; rarely arrhythmia or paralysis.",
+        "source_ids": ["pmid:37764649", "pmid:31605160"]
+      }
+    ]
+  },
+  {
+    "id": "pippali",
+    "sanskrit": "Pippali / Maricha",
+    "english": "Long pepper / black pepper (piperine)",
+    "botanical": "Piper longum L. / Piper nigrum L.",
+    "part_used": "fruit (piperine); also in Trikatu",
+    "aliases": ["pippali", "maricha", "kali mirch", "long pepper", "black pepper", "piper longum", "piper nigrum", "piperine", "trikatu"],
+    "safety_notes": []
+  },
+  {
+    "id": "lashuna",
+    "sanskrit": "Lashuna",
+    "english": "Garlic",
+    "botanical": "Allium sativum L.",
+    "part_used": "bulb",
+    "aliases": ["lashuna", "lahsun", "garlic", "allium sativum"],
+    "safety_notes": []
+  },
+  {
+    "id": "shunthi",
+    "sanskrit": "Shunthi / Ardraka",
+    "english": "Ginger",
+    "botanical": "Zingiber officinale Roscoe",
+    "part_used": "rhizome",
+    "aliases": ["shunthi", "sonth", "ardraka", "adrak", "ginger", "zingiber officinale"],
+    "safety_notes": []
+  },
+  {
+    "id": "gudmar",
+    "sanskrit": "Meshashringi",
+    "english": "Gurmar, gymnema",
+    "botanical": "Gymnema sylvestre (Retz.) R.Br. ex Sm.",
+    "part_used": "leaf",
+    "aliases": ["meshashringi", "gudmar", "gurmar", "gymnema", "gymnema sylvestre"],
+    "safety_notes": []
+  },
+  {
+    "id": "karavellaka",
+    "sanskrit": "Karavellaka",
+    "english": "Bitter melon, karela",
+    "botanical": "Momordica charantia L.",
+    "part_used": "fruit",
+    "aliases": ["karavellaka", "karela", "bitter melon", "bitter gourd", "momordica", "momordica charantia"],
+    "safety_notes": []
+  },
+  {
+    "id": "methika",
+    "sanskrit": "Methika",
+    "english": "Fenugreek",
+    "botanical": "Trigonella foenum-graecum L.",
+    "part_used": "seed",
+    "aliases": ["methika", "methi", "fenugreek", "trigonella", "trigonella foenum-graecum"],
+    "safety_notes": []
+  },
+  {
+    "id": "amalaki",
+    "sanskrit": "Amalaki",
+    "english": "Indian gooseberry, amla",
+    "botanical": "Phyllanthus emblica L. (syn. Emblica officinalis)",
+    "part_used": "fruit",
+    "aliases": ["amalaki", "amla", "aonla", "indian gooseberry", "emblica", "emblica officinalis", "phyllanthus emblica"],
+    "safety_notes": []
+  },
+  {
+    "id": "brahmi",
+    "sanskrit": "Brahmi",
+    "english": "Water hyssop",
+    "botanical": "Bacopa monnieri (L.) Wettst.",
+    "part_used": "whole plant",
+    "aliases": ["brahmi", "bacopa", "bacopa monnieri", "water hyssop"],
+    "safety_notes": []
+  },
+  {
+    "id": "arjuna",
+    "sanskrit": "Arjuna",
+    "english": "Arjun tree",
+    "botanical": "Terminalia arjuna (Roxb. ex DC.) Wight & Arn.",
+    "part_used": "bark",
+    "aliases": ["arjuna", "arjun", "terminalia arjuna"],
+    "safety_notes": []
+  },
+  {
+    "id": "shankhpushpi",
+    "sanskrit": "Shankhapushpi",
+    "english": "Shankhpushpi",
+    "botanical": "Convolvulus pluricaulis Choisy (identity varies by region)",
+    "part_used": "whole plant; often as a multi-herb syrup",
+    "aliases": ["shankhapushpi", "shankhpushpi", "shankpushpi", "convolvulus pluricaulis"],
+    "safety_notes": []
+  },
+  {
+    "id": "triphala",
+    "sanskrit": "Triphala",
+    "english": "Triphala (Amalaki, Bibhitaki, Haritaki)",
+    "botanical": "Phyllanthus emblica, Terminalia bellirica, Terminalia chebula",
+    "part_used": "fruit (polyherbal formulation)",
+    "aliases": ["triphala", "trifala"],
+    "safety_notes": []
+  },
+  {
+    "id": "nimba",
+    "sanskrit": "Nimba",
+    "english": "Neem",
+    "botanical": "Azadirachta indica A.Juss.",
+    "part_used": "leaf, seed oil",
+    "aliases": ["nimba", "neem", "azadirachta", "azadirachta indica"],
+    "safety_notes": []
+  },
+  {
+    "id": "tulsi",
+    "sanskrit": "Tulasi",
+    "english": "Holy basil",
+    "botanical": "Ocimum tenuiflorum L. (syn. O. sanctum)",
+    "part_used": "leaf",
+    "aliases": ["tulasi", "tulsi", "holy basil", "ocimum sanctum", "ocimum tenuiflorum"],
+    "safety_notes": []
+  }
+]
