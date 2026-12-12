@@ -7,7 +7,7 @@ name = "ayurhdi"
 version = "0.1.0"
 description = "Open, sourced data on interactions between Ayurvedic herbs and modern drugs"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = "MIT"
 authors = [{ name = "Dr. Rajeev Shankar Tiwari, BAMS" }]
 keywords = ["ayurveda", "herb-drug interactions", "pharmacology", "clinical decision support", "dataset"]
