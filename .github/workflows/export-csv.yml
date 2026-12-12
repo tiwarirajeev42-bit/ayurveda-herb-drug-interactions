@@ -1,0 +1,29 @@
+name: export-csv
+
+# Keeps the CSV copies in data/ in step with the JSON data on every change to main.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "src/ayurhdi/data/**"
+      - "scripts/export_csv.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/export_csv.py
+      - name: Commit updated CSV files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || (git commit -m "Update CSV exports" && git push)
