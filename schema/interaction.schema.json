@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Herb-drug interaction record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "herb", "target", "effect", "summary", "mechanism", "evidence_level", "basis", "severity", "management", "source_ids", "clinical_review"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9_]+-[a-z0-9_]+$"},
+    "herb": {"type": "string"},
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "name"],
+      "properties": {
+        "type": {"enum": ["drug", "class"]},
+        "name": {"type": "string", "minLength": 1}
+      }
+    },
+    "effect": {"enum": ["increases_drug_level", "decreases_drug_level", "additive_effect", "opposing_effect", "possible_increased_bleeding", "enzyme_inhibition", "no_significant_effect"]},
+    "summary": {"type": "string", "minLength": 20},
+    "mechanism": {"type": "string", "minLength": 3},
+    "evidence_level": {"enum": ["human_interaction_study", "case_report", "human_effect_study", "animal", "in_vitro"]},
+    "basis": {"enum": ["direct", "inferred_from_herb_effect"]},
+    "severity": {"enum": ["major", "moderate", "minor", "unclear"]},
+    "management": {"type": "string", "minLength": 10},
+    "source_ids": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^(pmid|doi):.+"}},
+    "clinical_review": {"enum": ["pending", "reviewed"]}
+  }
+}

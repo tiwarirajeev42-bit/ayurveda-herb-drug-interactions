@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below, and cite the original studies for specific interactions."
+title: "Ayurvedic Herb–Drug Interactions: an open, sourced dataset"
+version: 0.1.0
+date-released: 2026-12-12
+license: CC-BY-4.0
+repository-code: "https://github.com/tiwarirajeev42-bit/ayurveda-herb-drug-interactions"
+authors:
+  - family-names: Tiwari
+    given-names: Rajeev Shankar
+keywords:
+  - Ayurveda
+  - herb-drug interactions
+  - pharmacovigilance
+  - dataset

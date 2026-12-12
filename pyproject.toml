@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ayurhdi"
+version = "0.1.0"
+description = "Open, sourced data on interactions between Ayurvedic herbs and modern drugs"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [{ name = "Dr. Rajeev Shankar Tiwari, BAMS" }]
+keywords = ["ayurveda", "herb-drug interactions", "pharmacology", "clinical decision support", "dataset"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Intended Audience :: Healthcare Industry",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7", "jsonschema>=4"]
+
+[project.urls]
+Homepage = "https://github.com/tiwarirajeev42-bit/ayurveda-herb-drug-interactions"
+Issues = "https://github.com/tiwarirajeev42-bit/ayurveda-herb-drug-interactions/issues"
+
+[project.scripts]
+ayurhdi = "ayurhdi.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ayurhdi = ["data/*.json"]
